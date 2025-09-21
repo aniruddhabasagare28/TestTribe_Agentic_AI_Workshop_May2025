@@ -1,0 +1,20 @@
+Bug ID / Title,Steps to Reproduce,Expected behavior,Actual behavior,Severity
+login btn not working sometimes,,should login & go dashboard,nothing happen,high
+,,,,
+App crash on uploading pdf,,file upload success or show proper error,app close suddenly,critical
+,,,,
+wrong currency shown in checkout,,show 10 USD,show 10 EUR,blocker
+,,,,
+forgot password email not send,,reset email should send,no reset mail in inbox (esp yahoo users),major
+,,,,
+search feature no result,,atleast 5 docs match,nothing display,medium
+,,,,
+mobile view layout broken,,layout should be responsive,"homepage text overlap, button hidden",minor
+,,,,
+duplicate records in report,,report should show unique entries,some entries appear twice,high
+,,,,
+payment fail with amex card,,payment success,transaction failed msg,critical
+,,,,
+profile photo not update,,new photo should appear,old photo still showing,low
+,,,,
+logout link not visible,,logout link/button visible,no logout option,high
