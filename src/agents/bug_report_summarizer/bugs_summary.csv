@@ -1,20 +1,24 @@
 Bug ID / Title,Steps to Reproduce,Expected behavior,Actual behavior,Severity
-login btn not working sometimes,,should login & go dashboard,nothing happen,high
-,,,,
-App crash on uploading pdf,,file upload success or show proper error,app close suddenly,critical
-,,,,
-wrong currency shown in checkout,,show 10 USD,show 10 EUR,blocker
-,,,,
-forgot password email not send,,reset email should send,no reset mail in inbox (esp yahoo users),major
-,,,,
-search feature no result,,atleast 5 docs match,nothing display,medium
-,,,,
-mobile view layout broken,,layout should be responsive,"homepage text overlap, button hidden",minor
-,,,,
-duplicate records in report,,report should show unique entries,some entries appear twice,high
-,,,,
-payment fail with amex card,,payment success,transaction failed msg,critical
-,,,,
-profile photo not update,,new photo should appear,old photo still showing,low
-,,,,
-logout link not visible,,logout link/button visible,no logout option,high
+login btn not working sometimes,open chrome,,,
+,go staging site login,,,
+,enter creds,,,
+,click login,should login & go dashboard,nothing happen,HIGH
+App crash on uploading pdf,login,,,
+,go to upload page,,,
+,upload big file ~50mb,file upload success or show proper error,app close suddenly,CRITICAL
+wrong currency shown in checkout,add item $10,,,
+,checkout,show 10 USD,show 10 EUR,BLOCKER
+forgot password email not send,go login,,,
+,click forgot password,,,
+,enter mail,reset email should send,no reset mail in inbox (esp yahoo users),MAJOR
+search feature no result,login,,,
+,"search ""insurance""",atleast 5 docs match,nothing display,MEDIUM
+mobile view layout broken,open site on iphone 13 safari,layout should be responsive,"homepage text overlap, button hidden",MINOR
+duplicate records in report,run monthly sales report,report should show unique entries,some entries appear twice,HIGH
+payment fail with amex card,add item,,,
+,pay with amex,payment success,transaction failed msg,CRITICAL
+profile photo not update,login,,,
+,go profile,,,
+,upload new pic,new photo should appear,old photo still showing,LOW
+logout link not visible,login,,,
+,navigate pages,logout link/button visible,no logout option,HIGH
